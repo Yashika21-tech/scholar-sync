@@ -1,0 +1,6 @@
+requests
+nltk
+scikit-learn
+sentence-transformers
+numpy
+streamlit
